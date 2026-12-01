@@ -5822,6 +5822,21 @@
       "ticket": ""
     },
     {
+      "id": "EV-2022-0050",
+      "start": "2022-07-30",
+      "end": "2022-07-30",
+      "date": "30 Jul 2022",
+      "name": "Down by the Laituri Fest",
+      "venue": "Tuomiokirkkotori",
+      "city": "Turku",
+      "country": "Finland",
+      "details": "feat. Battle Beast",
+      "bands": [
+        "Battle Beast"
+      ],
+      "ticket": ""
+    },
+    {
       "id": "EV-2022-0035",
       "start": "2022-08-05",
       "end": "2022-08-05",
@@ -6090,6 +6105,128 @@
       "country": "Finland",
       "details": "",
       "bands": [],
+      "ticket": ""
+    },
+    {
+      "id": "EV-2022-0051",
+      "start": "2022-12-02",
+      "end": "2022-12-02",
+      "date": "2 Dec 2022",
+      "name": "Shade Empire",
+      "venue": "Varjobaari",
+      "city": "Tampere",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "Shade Empire"
+      ],
+      "ticket": ""
+    },
+    {
+      "id": "EV-2022-0052",
+      "start": "2022-12-03",
+      "end": "2022-12-03",
+      "date": "3 Dec 2022",
+      "name": "Shade Empire",
+      "venue": "Lepakkomies",
+      "city": "Helsinki",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "Shade Empire"
+      ],
+      "ticket": ""
+    },
+    {
+      "id": "EV-2022-0053",
+      "start": "2022-12-03",
+      "end": "2022-12-03",
+      "date": "3 Dec 2022",
+      "name": "Unholy Winter Fest",
+      "venue": "Joensuu Areena",
+      "city": "Joensuu",
+      "country": "Finland",
+      "details": "feat. Battle Beast",
+      "bands": [
+        "Battle Beast"
+      ],
+      "ticket": ""
+    },
+    {
+      "id": "EV-2022-0054",
+      "start": "2022-12-05",
+      "end": "2022-12-05",
+      "date": "5 Dec 2022",
+      "name": "Battle Beast",
+      "venue": "Lutakko",
+      "city": "Jyväskylä",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "Battle Beast"
+      ],
+      "ticket": ""
+    },
+    {
+      "id": "EV-2022-0055",
+      "start": "2022-12-09",
+      "end": "2022-12-09",
+      "date": "9 Dec 2022",
+      "name": "Battle Beast",
+      "venue": "Rytmikorjaamo",
+      "city": "Seinäjoki",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "Battle Beast"
+      ],
+      "ticket": ""
+    },
+    {
+      "id": "EV-2022-0056",
+      "start": "2022-12-10",
+      "end": "2022-12-10",
+      "date": "10 Dec 2022",
+      "name": "Battle Beast",
+      "venue": "Logomo",
+      "city": "Turku",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "Battle Beast"
+      ],
+      "ticket": ""
+    },
+    {
+      "id": "EV-2022-0057",
+      "start": "2022-12-17",
+      "end": "2022-12-17",
+      "date": "17 Dec 2022",
+      "name": "SAOR, …And Oceans",
+      "venue": "Tiivistämö",
+      "city": "Helsinki",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "SAOR",
+        "…And Oceans"
+      ],
+      "ticket": ""
+    },
+    {
+      "id": "EV-2022-0058",
+      "start": "2022-12-18",
+      "end": "2022-12-18",
+      "date": "18 Dec 2022",
+      "name": "SAOR, …And Oceans",
+      "venue": "Lutakko",
+      "city": "Jyväskylä",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "SAOR",
+        "…And Oceans"
+      ],
       "ticket": ""
     },
     {
@@ -14733,7 +14870,7 @@
         "Cryptic Hatred",
         "Ashen Tomb"
       ],
-      "ticket": "https://www.lippu.fi/en/event/melancholy-mass-2026-lutakko-21878373/"
+      "ticket": ""
     },
     {
       "id": "EV-2026-0150",
@@ -14751,7 +14888,7 @@
         "Cryptic Hatred",
         "Ashen Tomb"
       ],
-      "ticket": "https://www.tiketti.fi/melancholy-mass-helsinki-2026-aaniwalli-helsinki-lippuja/119062"
+      "ticket": ""
     },
     {
       "id": "EV-2026-0151",
@@ -14769,7 +14906,100 @@
         "Metempsychos",
         "Whisper"
       ],
-      "ticket": "https://www.tiketti.fi/torture-killer-psychoparalysis-metempsychos-lt-whisper-tickets/121139"
+      "ticket": ""
+    },
+    {
+      "id": "EV-2026-0167",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "date": "9 Dec 2026",
+      "name": "JP Leppäluoto",
+      "venue": "Raahesali",
+      "city": "Raahe",
+      "country": "Finland",
+      "details": "Joulu Pohjolassa",
+      "bands": [
+        "JP Leppäluoto"
+      ],
+      "ticket": "https://www.tiketti.fi/jp-leppaluoto-joulu-pohjolassa-raahesali-raahe-lippuja/120785"
+    },
+    {
+      "id": "EV-2026-0168",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "date": "15 Dec 2026",
+      "name": "JP Leppäluoto",
+      "venue": "Dubrovnik",
+      "city": "Helsinki",
+      "country": "Finland",
+      "details": "Joulu Pohjolassa",
+      "bands": [
+        "JP Leppäluoto"
+      ],
+      "ticket": "https://www.tiketti.fi/jp-leppaluoto-joulu-pohjolassa-dubrovnik-helsinki-lippuja/120780"
+    },
+    {
+      "id": "EV-2026-0169",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "date": "16 Dec 2026",
+      "name": "JP Leppäluoto",
+      "venue": "Kangasala-talo",
+      "city": "Kangasala",
+      "country": "Finland",
+      "details": "Joulu Pohjolassa",
+      "bands": [
+        "JP Leppäluoto"
+      ],
+      "ticket": "https://www.lippu.fi/event/jp-leppaluoto-joulu-pohjolassa-kangasala-talo-21790661/"
+    },
+    {
+      "id": "EV-2026-0170",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "date": "17 Dec 2026",
+      "name": "JP Leppäluoto",
+      "venue": "Akustiikka",
+      "city": "Ylivieska",
+      "country": "Finland",
+      "details": "Joulu Pohjolassa",
+      "bands": [
+        "JP Leppäluoto"
+      ],
+      "ticket": "https://www.lippu.fi/event/jp-leppaluoto-joulu-pohjolassa-ylivieskan-kulttuurikeskus-akustiikka-21780250/?affiliate=HKK&inApp=true"
+    },
+    {
+      "id": "EV-2026-0171",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "date": "21 Dec 2026",
+      "name": "JP Leppäluoto",
+      "venue": "Hyvinkääsali",
+      "city": "Hyvinkää",
+      "country": "Finland",
+      "details": "Joulu Pohjolassa",
+      "bands": [
+        "JP Leppäluoto"
+      ],
+      "ticket": "https://www.lippu.fi/en/event/jp-leppaluoto-joulu-pohjolassa-hyvinkaasali-22097283/"
+    },
+    {
+      "id": "EV-2027-0046",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan 2027",
+      "name": "Afterlight",
+      "venue": "Tiivistämö",
+      "city": "Helsinki",
+      "country": "Finland",
+      "details": "feat. Crimson Sun, with Silence The Echo, Never Obey Again, Balance Breach",
+      "bands": [
+        "Crimson Sun",
+        "Silence The Echo",
+        "Never Obey Again",
+        "Balance Breach"
+      ],
+      "ticket": "https://www.tiketti.fi/never-obey-again-ita-balance-breach-silence-the-echo-lippuja/121621"
     },
     {
       "id": "EV-2027-0002",
@@ -14899,7 +15129,7 @@
       "venue": "Hiedanranta",
       "city": "Tampere",
       "country": "Finland",
-      "details": "Igorrr, Alcest, Kalandra, Der Weg Einer Freiheit, Long Distance Calling, Vulkan, Karmanjakah, Pain of Salvation, Plini, Einar Solberg, Sara, Heretoir, Slow Crush, Noiduin, Cult of Luna",
+      "details": "Igorrr, Alcest, Kalandra, Der Weg Einer Freiheit, Long Distance Calling, Vulkan, Karmanjakah, Pain of Salvation, Plini, Einar Solberg, Sara, Heretoir, Slow Crush, Noiduin, Cult of Luna, HEALTH, Emma Ruth Rundle, We Lost The Sea, An Abstract Illusion, Polymoon, Ikinä",
       "bands": [
         "Igorrr",
         "Alcest",
@@ -14915,7 +15145,13 @@
         "Heretoir",
         "Slow Crush",
         "Noiduin",
-        "Cult of Luna"
+        "Cult of Luna",
+        "HEALTH",
+        "Emma Ruth Rundle",
+        "We Lost The Sea",
+        "An Abstract Illusion",
+        "Polymoon",
+        "Ikinä"
       ],
       "ticket": "https://www.tiketti.fi/ankea-festival-hiedanrannan-tehdasaukio-tampere-lippuja/118784"
     },
@@ -14928,8 +15164,14 @@
       "venue": "Kyminlinnan linnoitus",
       "city": "Kotka",
       "country": "Finland",
-      "details": "",
-      "bands": [],
+      "details": "Omnium Gatherum, Ruoska, Lähiöbotox, Cumbeast, Crimson Sun",
+      "bands": [
+        "Omnium Gatherum",
+        "Ruoska",
+        "Lähiöbotox",
+        "Cumbeast",
+        "Crimson Sun"
+      ],
       "ticket": "https://www.tiketti.fi/dark-river-festival-2027-kyminlinna-kotka-lippuja/122063"
     },
     {
@@ -14960,5 +15202,5 @@
       "ticket": "https://www.netticket.fi/kaaos-festival-2027"
     }
   ],
-  "lastSnapshotDay": "2026-11-24"
+  "lastSnapshotDay": "2026-12-01"
 }
