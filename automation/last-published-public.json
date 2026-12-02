@@ -14909,6 +14909,21 @@
       "ticket": ""
     },
     {
+      "id": "EV-2026-0166",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "date": "7 Dec 2026",
+      "name": "Jamie Duffy",
+      "venue": "Aleksanterin teatteri",
+      "city": "Helsinki",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "Jamie Duffy"
+      ],
+      "ticket": "https://www.livenation.fi/en/event/jamie-duffy-helsinki-tickets-edp1671526"
+    },
+    {
       "id": "EV-2026-0167",
       "start": "2026-12-09",
       "end": "2026-12-09",
@@ -15051,12 +15066,15 @@
       "venue": "Zemppi Areena",
       "city": "Kempele",
       "country": "Finland",
-      "details": "10th anniversary edition; feat. Kalmah; with Amorphis, Dark Tranquillity, Deathchain. More artists to be announced.",
+      "details": "10th anniversary edition; feat. Kalmah; with Amorphis, Dark Tranquillity, Deathchain, For My Pain…, Wrongler, Rock DJ Sändi. More artists to be announced.",
       "bands": [
         "Kalmah",
         "Amorphis",
         "Dark Tranquillity",
-        "Deathchain"
+        "Deathchain",
+        "For My Pain…",
+        "Wrongler",
+        "Rock DJ Sändi"
       ],
       "ticket": "https://zrock.fi/tickets/"
     },
@@ -15202,5 +15220,5 @@
       "ticket": "https://www.netticket.fi/kaaos-festival-2027"
     }
   ],
-  "lastSnapshotDay": "2026-12-01"
+  "lastSnapshotDay": "2026-12-02"
 }
