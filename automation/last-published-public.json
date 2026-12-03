@@ -15058,6 +15058,132 @@
       "ticket": "https://www.jelmu.net/event/kadotus-metal-meeting-2027-2pv"
     },
     {
+      "id": "EV-2027-0003",
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "date": "5 Mar 2027",
+      "name": "Kaunis Kuolematon, The Man-Eating Tree",
+      "venue": "Klubi",
+      "city": "Tampere",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027",
+      "bands": [
+        "Kaunis Kuolematon",
+        "The Man-Eating Tree"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+    },
+    {
+      "id": "EV-2027-0004",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "date": "6 Mar 2027",
+      "name": "Kaunis Kuolematon, The Man-Eating Tree",
+      "venue": "Kerubi",
+      "city": "Joensuu",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027",
+      "bands": [
+        "Kaunis Kuolematon",
+        "The Man-Eating Tree"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+    },
+    {
+      "id": "EV-2027-0005",
+      "start": "2027-03-12",
+      "end": "2027-03-12",
+      "date": "12 Mar 2027",
+      "name": "Kaunis Kuolematon, The Man-Eating Tree",
+      "venue": "Lutakko",
+      "city": "Jyväskylä",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027",
+      "bands": [
+        "Kaunis Kuolematon",
+        "The Man-Eating Tree"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+    },
+    {
+      "id": "EV-2027-0006",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "date": "13 Mar 2027",
+      "name": "Kaunis Kuolematon, The Man-Eating Tree",
+      "venue": "Haitaritehdas Areena",
+      "city": "Kouvola",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027",
+      "bands": [
+        "Kaunis Kuolematon",
+        "The Man-Eating Tree"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+    },
+    {
+      "id": "EV-2027-0007",
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "date": "19 Mar 2027",
+      "name": "Kaunis Kuolematon",
+      "venue": "Teatro",
+      "city": "Turku",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027; with Aeonian Sorrow",
+      "bands": [
+        "Kaunis Kuolematon",
+        "Aeonian Sorrow"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+    },
+    {
+      "id": "EV-2027-0008",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "date": "20 Mar 2027",
+      "name": "Kaunis Kuolematon",
+      "venue": "Ääniwalli",
+      "city": "Helsinki",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027; with Aeonian Sorrow",
+      "bands": [
+        "Kaunis Kuolematon",
+        "Aeonian Sorrow"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+    },
+    {
+      "id": "EV-2027-0035",
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "date": "25 Mar 2027",
+      "name": "Kaunis Kuolematon",
+      "venue": "45 Special",
+      "city": "Oulu",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027",
+      "bands": [
+        "Kaunis Kuolematon"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+    },
+    {
+      "id": "EV-2027-0011",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "date": "26 Mar 2027",
+      "name": "Kaunis Kuolematon",
+      "venue": "Fanny",
+      "city": "Vaasa",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027",
+      "bands": [
+        "Kaunis Kuolematon"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+    },
+    {
       "id": "EV-2027-0037",
       "start": "2027-04-09",
       "end": "2027-04-10",
@@ -15077,6 +15203,23 @@
         "Rock DJ Sändi"
       ],
       "ticket": "https://zrock.fi/tickets/"
+    },
+    {
+      "id": "EV-2027-0047",
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "date": "8 May 2027",
+      "name": "Kaunis Kuolematon, Marianas Rest, The Man-Eating Tree",
+      "venue": "Lyyra Sali",
+      "city": "Kirkkonummi",
+      "country": "Finland",
+      "details": "Vapaus Anniversary Tour 2027",
+      "bands": [
+        "Kaunis Kuolematon",
+        "Marianas Rest",
+        "The Man-Eating Tree"
+      ],
+      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
     },
     {
       "id": "EV-2027-0014",
@@ -15220,5 +15363,5 @@
       "ticket": "https://www.netticket.fi/kaaos-festival-2027"
     }
   ],
-  "lastSnapshotDay": "2026-12-02"
+  "lastSnapshotDay": "2026-12-03"
 }
