@@ -14899,7 +14899,7 @@
       "venue": "Vernissa",
       "city": "Vantaa",
       "country": "Finland",
-      "details": "with (Psychoparalysis), Metempsychos, Whisper",
+      "details": "feat. Psychoparalysis; with Metempsychos, Whisper",
       "bands": [
         "Torture Killer",
         "Psychoparalysis",
@@ -14909,34 +14909,19 @@
       "ticket": ""
     },
     {
-      "id": "EV-2026-0166",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dec 2026",
-      "name": "Jamie Duffy",
-      "venue": "Aleksanterin teatteri",
+      "id": "EV-2026-0172",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "date": "13 Dec 2026",
+      "name": "Nubiyan Twist",
+      "venue": "On the Rocks",
       "city": "Helsinki",
       "country": "Finland",
       "details": "",
       "bands": [
-        "Jamie Duffy"
+        "Nubiyan Twist"
       ],
-      "ticket": "https://www.livenation.fi/en/event/jamie-duffy-helsinki-tickets-edp1671526"
-    },
-    {
-      "id": "EV-2026-0167",
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "date": "9 Dec 2026",
-      "name": "JP Leppäluoto",
-      "venue": "Raahesali",
-      "city": "Raahe",
-      "country": "Finland",
-      "details": "Joulu Pohjolassa",
-      "bands": [
-        "JP Leppäluoto"
-      ],
-      "ticket": "https://www.tiketti.fi/jp-leppaluoto-joulu-pohjolassa-raahesali-raahe-lippuja/120785"
+      "ticket": "https://www.livenation.fi/event/nubiyan-twist-helsinki-tickets-edp1666736"
     },
     {
       "id": "EV-2026-0168",
@@ -15071,7 +15056,7 @@
         "Kaunis Kuolematon",
         "The Man-Eating Tree"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": "https://www.tiketti.fi/kaunis-kuolematon-the-man-eating-tree-tullikamarin-klubi-lippuja/123009"
     },
     {
       "id": "EV-2027-0004",
@@ -15087,7 +15072,7 @@
         "Kaunis Kuolematon",
         "The Man-Eating Tree"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": "https://www.ticketmaster.fi/event/kaunis-kuolematon-the-man-eating-tree-lippuja/147287650?language=en-us"
     },
     {
       "id": "EV-2027-0005",
@@ -15103,7 +15088,7 @@
         "Kaunis Kuolematon",
         "The Man-Eating Tree"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": "https://www.jelmu.net/en/event/kaunis-kuolematon"
     },
     {
       "id": "EV-2027-0006",
@@ -15119,7 +15104,7 @@
         "Kaunis Kuolematon",
         "The Man-Eating Tree"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": "https://www.seat4.me/tapahtuma/haitaritehdas/kaunis-kuolematon-ja-the-man-eating-tree-2027"
     },
     {
       "id": "EV-2027-0007",
@@ -15151,7 +15136,25 @@
         "Kaunis Kuolematon",
         "Aeonian Sorrow"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": "https://www.tiketti.fi/kaunis-kuolematon-aeonian-sorrow-aaniwalli-helsinki-lippuja/123014"
+    },
+    {
+      "id": "EV-2027-0009",
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "date": "25 Mar 2027",
+      "name": "Hatefeast Metal Festival",
+      "venue": "Ääniwalli",
+      "city": "Helsinki",
+      "country": "Finland",
+      "details": "Feastival Tour 2027 · feat. Nailed to Obscurity, Shape of Despair, Vermilia, Shade Empire",
+      "bands": [
+        "Nailed to Obscurity",
+        "Shape of Despair",
+        "Vermilia",
+        "Shade Empire"
+      ],
+      "ticket": ""
     },
     {
       "id": "EV-2027-0035",
@@ -15166,7 +15169,25 @@
       "bands": [
         "Kaunis Kuolematon"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": "https://app.menox.fi/events/oulu/kaunis-kuolematon"
+    },
+    {
+      "id": "EV-2027-0010",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "date": "26 Mar 2027",
+      "name": "Hatefeast Metal Festival",
+      "venue": "Fuusio",
+      "city": "Turku",
+      "country": "Finland",
+      "details": "Feastival Tour 2027 · feat. Nailed to Obscurity, Shape of Despair, Vermilia, Shade Empire",
+      "bands": [
+        "Nailed to Obscurity",
+        "Shape of Despair",
+        "Vermilia",
+        "Shade Empire"
+      ],
+      "ticket": ""
     },
     {
       "id": "EV-2027-0011",
@@ -15181,7 +15202,25 @@
       "bands": [
         "Kaunis Kuolematon"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": "https://www.netticket.fi/kaunis-kuolematon?language=fi"
+    },
+    {
+      "id": "EV-2027-0012",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "date": "27 Mar 2027",
+      "name": "Hatefeast Metal Festival",
+      "venue": "Sawohouse Underground",
+      "city": "Kuopio",
+      "country": "Finland",
+      "details": "Feastival Tour 2027 · feat. Nailed to Obscurity, Shape of Despair, Vermilia, Shade Empire",
+      "bands": [
+        "Nailed to Obscurity",
+        "Shape of Despair",
+        "Vermilia",
+        "Shade Empire"
+      ],
+      "ticket": ""
     },
     {
       "id": "EV-2027-0037",
@@ -15192,13 +15231,15 @@
       "venue": "Zemppi Areena",
       "city": "Kempele",
       "country": "Finland",
-      "details": "10th anniversary edition; feat. Kalmah; with Amorphis, Dark Tranquillity, Deathchain, For My Pain…, Wrongler, Rock DJ Sändi. More artists to be announced.",
+      "details": "10th anniversary edition; feat. Kalmah; with Amorphis, Dark Tranquillity, Deathchain, For My Pain…, Arion, Wolfram, Wrongler, Rock DJ Sändi. Day schedule to be announced in January.",
       "bands": [
         "Kalmah",
         "Amorphis",
         "Dark Tranquillity",
         "Deathchain",
         "For My Pain…",
+        "Arion",
+        "Wolfram",
         "Wrongler",
         "Rock DJ Sändi"
       ],
@@ -15219,7 +15260,7 @@
         "Marianas Rest",
         "The Man-Eating Tree"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": ""
     },
     {
       "id": "EV-2027-0014",
@@ -15344,7 +15385,7 @@
       "venue": "Vaskiluoto",
       "city": "Vaasa",
       "country": "Finland",
-      "details": "Tarja Turunen, Marko Hietala, Blaze Bayley, Old Man’s Child, Scar Symmetry, The Unguided, Fimbul Winter, Black Spikes, Zero Nine, Soilwork, Smash Into Pieces, Lillmåns, Numento",
+      "details": "Tarja Turunen, Marko Hietala, Blaze Bayley, Old Man’s Child, Scar Symmetry, The Unguided, Fimbul Winter, Black Spikes, Zero Nine, Soilwork, Smash Into Pieces, Lillmåns, Numento, Battle Beast, Awake Again, Merta, Shiraz Lane",
       "bands": [
         "Tarja Turunen",
         "Marko Hietala",
@@ -15358,10 +15399,14 @@
         "Soilwork",
         "Smash Into Pieces",
         "Lillmåns",
-        "Numento"
+        "Numento",
+        "Battle Beast",
+        "Awake Again",
+        "Merta",
+        "Shiraz Lane"
       ],
       "ticket": "https://www.netticket.fi/kaaos-festival-2027"
     }
   ],
-  "lastSnapshotDay": "2026-12-03"
+  "lastSnapshotDay": "2026-12-08"
 }
