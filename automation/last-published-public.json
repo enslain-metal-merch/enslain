@@ -14921,7 +14921,7 @@
       "bands": [
         "Nubiyan Twist"
       ],
-      "ticket": "https://www.livenation.fi/event/nubiyan-twist-helsinki-tickets-edp1666736"
+      "ticket": ""
     },
     {
       "id": "EV-2026-0168",
@@ -15026,6 +15026,21 @@
       "ticket": "https://www.ticketmaster.fi/artist/rukan-hiihtohelvetti-lippuja/1471334"
     },
     {
+      "id": "EV-2027-0052",
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "date": "2 Feb 2027",
+      "name": "Young Gun Silver Fox",
+      "venue": "Tavastia",
+      "city": "Helsinki",
+      "country": "Finland",
+      "details": "",
+      "bands": [
+        "Young Gun Silver Fox"
+      ],
+      "ticket": "https://www.livenation.fi/en/event/young-gun-silver-fox-nordic-nights-27-helsinki-tickets-edp1677779"
+    },
+    {
       "id": "EV-2027-0045",
       "start": "2027-02-13",
       "end": "2027-02-13",
@@ -15120,7 +15135,7 @@
         "Kaunis Kuolematon",
         "Aeonian Sorrow"
       ],
-      "ticket": "https://nem.fi/events/kaunis-kuolematon-vapaus-anniversary-tour/"
+      "ticket": "https://logomo.lippu.fi/event/KAUNIS-KUOLEMATON-%2B-AEONIAN-SORROW-K-18/168890/414269/details"
     },
     {
       "id": "EV-2027-0008",
@@ -15154,7 +15169,7 @@
         "Vermilia",
         "Shade Empire"
       ],
-      "ticket": ""
+      "ticket": "https://www.tiketti.fi/hatefeast-metal-festival-aaniwalli-helsinki-tickets/123204"
     },
     {
       "id": "EV-2027-0035",
@@ -15187,7 +15202,7 @@
         "Vermilia",
         "Shade Empire"
       ],
-      "ticket": ""
+      "ticket": "https://biletti.fi/e/hatefeast-turku"
     },
     {
       "id": "EV-2027-0011",
@@ -15220,7 +15235,7 @@
         "Vermilia",
         "Shade Empire"
       ],
-      "ticket": ""
+      "ticket": "https://www.tiketti.fi/hatefeast-metal-festival-sawohouse-kuopio-lippuja/123203"
     },
     {
       "id": "EV-2027-0037",
@@ -15366,12 +15381,18 @@
       "venue": "Kyminlinnan linnoitus",
       "city": "Kotka",
       "country": "Finland",
-      "details": "Omnium Gatherum, Ruoska, Lähiöbotox, Cumbeast, Crimson Sun",
+      "details": "Turmion Kätilöt, Allt, Finntroll, Omnium Gatherum, Brymir, Ruoska, Lähiöbotox, Cumbeast, Royal Sorrow, Kneel Before The Death, Crimson Sun",
       "bands": [
+        "Turmion Kätilöt",
+        "Allt",
+        "Finntroll",
         "Omnium Gatherum",
+        "Brymir",
         "Ruoska",
         "Lähiöbotox",
         "Cumbeast",
+        "Royal Sorrow",
+        "Kneel Before The Death",
         "Crimson Sun"
       ],
       "ticket": "https://www.tiketti.fi/dark-river-festival-2027-kyminlinna-kotka-lippuja/122063"
@@ -15408,5 +15429,5 @@
       "ticket": "https://www.netticket.fi/kaaos-festival-2027"
     }
   ],
-  "lastSnapshotDay": "2026-12-08"
+  "lastSnapshotDay": "2026-12-15"
 }
