@@ -14936,7 +14936,7 @@
       "bands": [
         "JP Leppäluoto"
       ],
-      "ticket": "https://www.tiketti.fi/jp-leppaluoto-joulu-pohjolassa-dubrovnik-helsinki-lippuja/120780"
+      "ticket": ""
     },
     {
       "id": "EV-2026-0169",
@@ -15429,5 +15429,5 @@
       "ticket": "https://www.netticket.fi/kaaos-festival-2027"
     }
   ],
-  "lastSnapshotDay": "2026-12-15"
+  "lastSnapshotDay": "2026-12-16"
 }
