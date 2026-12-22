@@ -14951,7 +14951,7 @@
       "bands": [
         "JP Leppäluoto"
       ],
-      "ticket": "https://www.lippu.fi/event/jp-leppaluoto-joulu-pohjolassa-kangasala-talo-21790661/"
+      "ticket": ""
     },
     {
       "id": "EV-2026-0170",
@@ -14966,7 +14966,7 @@
       "bands": [
         "JP Leppäluoto"
       ],
-      "ticket": "https://www.lippu.fi/event/jp-leppaluoto-joulu-pohjolassa-ylivieskan-kulttuurikeskus-akustiikka-21780250/?affiliate=HKK&inApp=true"
+      "ticket": ""
     },
     {
       "id": "EV-2026-0171",
@@ -14981,7 +14981,7 @@
       "bands": [
         "JP Leppäluoto"
       ],
-      "ticket": "https://www.lippu.fi/en/event/jp-leppaluoto-joulu-pohjolassa-hyvinkaasali-22097283/"
+      "ticket": ""
     },
     {
       "id": "EV-2027-0046",
@@ -15427,7 +15427,56 @@
         "Shiraz Lane"
       ],
       "ticket": "https://www.netticket.fi/kaaos-festival-2027"
+    },
+    {
+      "id": "EV-2027-0019",
+      "start": "2027-08-13",
+      "end": "2027-08-14",
+      "date": "13–14 Aug 2027",
+      "name": "Saarihelvetti",
+      "venue": "Viikinsaari",
+      "city": "Tampere",
+      "country": "Finland",
+      "details": "Turmion Kätilöt, Norther, Gutalax, Kaunis Kuolematon, Ruoska, Brymir, Lähiöbotox, Paara",
+      "bands": [
+        "Turmion Kätilöt",
+        "Norther",
+        "Gutalax",
+        "Kaunis Kuolematon",
+        "Ruoska",
+        "Brymir",
+        "Lähiöbotox",
+        "Paara"
+      ],
+      "ticket": "https://www.lippu.fi/artist/saarihelvetti/"
+    },
+    {
+      "id": "EV-2027-0054",
+      "start": "2027-09-17",
+      "end": "2027-09-18",
+      "date": "17–18 Sep 2027",
+      "name": "Kuolio Fest",
+      "venue": "Wanha Satama",
+      "city": "Kuopio",
+      "country": "Finland",
+      "details": "Anatomia, Deathchain, Gangrenated, Intubation, Lantern, Left Cross, Morbific, Mutant, Mystification FF, Nedgravd, Nerve Saw, Primitive Warfare, Rippikoulu",
+      "bands": [
+        "Anatomia",
+        "Deathchain",
+        "Gangrenated",
+        "Intubation",
+        "Lantern",
+        "Left Cross",
+        "Morbific",
+        "Mutant",
+        "Mystification FF",
+        "Nedgravd",
+        "Nerve Saw",
+        "Primitive Warfare",
+        "Rippikoulu"
+      ],
+      "ticket": "https://biletti.fi/e/kuolio-fest-iii-kuopio"
     }
   ],
-  "lastSnapshotDay": "2026-12-16"
+  "lastSnapshotDay": "2026-12-22"
 }
